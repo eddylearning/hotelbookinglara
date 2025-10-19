@@ -50,3 +50,8 @@ Route::post('/logout', function () {
     return redirect('/login');
 })->name('logout');
 
+Route::get('/home',[HomeController::class, 'index'])->name('home');
+Route::get('/about',[AboutController::class, 'index'])->name('about');
+Route::get('/calender', [CalendarController::class, 'index'])->name('calender');
+Route::get('/create', [CreateConroller::class, 'index'])->name('create');
+Route::get('/confirm', [ConfirmController::class, 'index'])->name('confirm');
