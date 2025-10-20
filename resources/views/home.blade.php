@@ -1,10 +1,12 @@
- <!DOCTYPE html>
+ {{-- <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hotel Booking</title>
+  <title>Hotel Booking</title> --}}
   {{-- <link rel="stylesheet" href="style.css" /> --}}
+{{-- 
+  <style>
   body {
   font-family: Arial, sans-serif;
   background-color: #f4f4f4;
@@ -80,9 +82,9 @@ h1, h2 {
   border-radius: 4px;
   cursor: pointer;
 }
-
-</head>
-<body>
+</style>
+</head> --}}
+{{-- <body>
   <div class="container">
     <h1>Hotel Booking</h1>
     
@@ -104,8 +106,8 @@ h1, h2 {
 
   <script src="script.js"></script>
 </body>
-</html>
-
+</html> --}}
+{{-- <script
 
 const rooms = [
   { id: 1, name: "Deluxe Room", price: 120 },
@@ -152,3 +154,12 @@ function displayRooms() {
 function bookRoom(roomName) {
   alert(`You have booked the ${roomName}. Thank you!`);
 }
+</script> --}}
+
+<!-- resources/views/home.blade.php -->
+@extends('bookings.frontendlayout.frontendlayout')
+
+@section('content')
+  <h1>Welcome to Our Hotel</h1>
+  <p>Enjoy a luxurious stay with premium service and comfort. Book your room online with ease.</p>
+@endsection
